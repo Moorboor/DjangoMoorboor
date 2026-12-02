@@ -28,7 +28,6 @@ urlpatterns = [
     path('', views.home_view, name='home'),
     path('admin/', admin.site.urls),
     path('home/', views.home_view, name='home'),
-    path('contacts/', views.contact_view, name='contacts'),
     path('gallery/', views.gallery_view, name='gallery'),
     path('gallery/<int:pk>/', views.artwork_view, name='artworkDetail'), 
     path('api/artworks/', views.ProductListAPI.as_view()),
